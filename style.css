@@ -1,0 +1,116 @@
+/* .text::first-letter{
+    font-size: 40px;
+    color:rgb(0, 255, 170);
+}
+.text::first-line{
+    background-color: white;
+}
+
+
+li:nth-child(odd){
+    color: hotpink;
+}
+li:nth-child(even){
+    color:rgb(0, 255, 170)
+}
+a:link{
+    color: hotpink;
+}
+a:visited{
+    color: rgb(255, 30, 142);
+} */
+body{
+    background-image: url(https://avatars.mds.yandex.net/i?id=67a58e94f71512af3ef1943628799f8d9c60fd6e-12661511-images-thumbs&n=13);
+}
+
+.container{
+    gap: 10px;
+
+    display: flex;
+}
+.element{
+    width: 300px;
+    height: 700px;
+    border: 1px solid black;
+    justify-self: center;
+    text-align: center;
+
+}
+::selection{
+    color: deeppink;
+}
+
+input::placeholder{
+    color: rgb(255, 135, 199);
+}
+button{
+    width: 100px;
+    height: 50px;
+    background-color: aliceblue;
+}
+button:hover{
+    background-color: rgb(251, 153, 236);
+    width: 110px;
+    height: 60px;
+}
+button:active{
+    transform: scale(0.98);
+    background-color: rgb(0, 255, 170);
+}
+input:focus{
+    border: 2px solid rgb(0, 0, 0);
+    background-color: rgb(251, 175, 213)   ;
+}
+.element:hover{
+    background-color: antiquewhite;
+    width: 400px;
+    height: 800px;
+
+}
+.element:nth-child(odd){
+    color: hotpink;
+}
+.element:nth-child(even){
+    color:rgb(0, 255, 170)
+}
+
+.car{
+    width: 440px;
+    height: 440px;
+    position: relative;
+    animation: go 3s infinite;
+}
+@keyframes go{
+    0%{
+        left: 0%;
+    }
+    100%{
+        left: 85%;
+    }
+}
+
+
+@keyframes anim{
+    50%{
+        background-color: aqua;
+        border-radius: 50%;
+    }
+    100%{
+        background-color: rgb(0, 255, 170);
+        border-radius: 50%;
+    }
+}
+
+.slime{
+    width: 200px;
+    height: 220px;
+    background-image: url(slime.webp);
+    animation-name: slime;
+    animation: slime 1s steps(9) infinite;
+}
+@keyframes slime{
+
+    100%{
+        background-position: 1800px 0px;
+    }
+}
